@@ -93,3 +93,18 @@ All three CUDA cases passed on two NVIDIA H100 NVL GPUs in 191.57 seconds
 This validates the small-model two-GPU strategy cases with resident, model-level
 and ordinary layerwise CPU offload. Full-checkpoint distributed generation
 quality and latency have not been measured.
+
+### Dense QKV on Ascend 950
+
+For the unquantized BF16 video DiT with fixed dense FlashAttention, strict
+Ulysses can accept Q/K/V grouped by destination rank. When MindIE-SD exposes
+`num_head_partitions`, Eagle writes contiguous `[P, S_local, H/P, D]` tensors
+for the three HCCL all-to-all exchanges. The receiver views each result as
+`[1, P * S_local, H/P, D]`. Attention and the reverse exchange are unchanged.
+
+The video pipeline selects this layout for its primary DiT at initialization
+without a new flag. Its unbatched packed rows have three dimensions by
+default. A fourth dimension from Eagle identifies the destination axis and
+the producer passes the partition count in attention metadata. The separate
+reference DiT, token refiner, older MindIE-SD versions, packed QKV, symmetric
+memory and chunked overlap retain their existing input layouts.
