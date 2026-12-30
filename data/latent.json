@@ -1,0 +1,26 @@
+{
+  "mxfp8": {
+    "audio_warmup_latent": {
+      "cosine": 0.9879689139689574,
+      "relative_l2": 0.16659729109934396,
+      "max_abs": 1.4273542165756226
+    },
+    "video_warmup_latent": {
+      "cosine": 0.7726410848349056,
+      "relative_l2": 0.6780854866309831,
+      "max_abs": 6.632733702659607
+    }
+  },
+  "mixed": {
+    "audio_warmup_latent": {
+      "cosine": 0.9955457683744037,
+      "relative_l2": 0.09611034534862263,
+      "max_abs": 0.8497973456978798
+    },
+    "video_warmup_latent": {
+      "cosine": 0.7796459433978553,
+      "relative_l2": 0.6627411530130621,
+      "max_abs": 6.789155125617981
+    }
+  }
+}

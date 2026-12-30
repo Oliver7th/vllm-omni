@@ -1,0 +1,505 @@
+{
+  "mode": "bf16",
+  "settings": {
+    "PROMPT": "A red fox walks through fresh snow while wind moves the pine branches.",
+    "STEPS": "16",
+    "SEED": "42",
+    "CLIP_SECONDS": "10",
+    "SIZE": "1280x720",
+    "RUNS": "1"
+  },
+  "startup_s": 108,
+  "initial_input_hashes": {
+    "noise_video_hash": "d5326266d7ee39a8f044156132ff28ed343d80f4de3d0a2016cbcbb069694c28",
+    "noise_audio_hash": "92076f256df0eb50d7402cc31369b4e1755433f939a2a7268274652a7c353c4b",
+    "text_hash": "f26a909c82fe590be8ac1b485e4439f61fdb2b6d81b3eabb688ba3372e49f6bb"
+  },
+  "warmup": {
+    "http_status": 200,
+    "elapsed_s": 857.414763,
+    "bytes": 14318705,
+    "sha256": "d3efd4b1f25bd9d27da57c7d72f476645b15452b1721e4a381421be5010da349",
+    "ranks": [
+      {
+        "rank": 0,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 845.4659826200223,
+        "step_ms": [
+          262900.34375,
+          49041.63671875,
+          36507.08203125,
+          39487.546875,
+          38413.66015625,
+          38964.3828125,
+          37320.23828125,
+          36990.890625,
+          36621.39453125,
+          37582.2890625,
+          36763.69140625,
+          37959.42578125,
+          36742.33203125,
+          38582.39453125,
+          40406.7421875,
+          41185.50390625
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.548828125
+      },
+      {
+        "rank": 1,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 845.4661607100861,
+        "step_ms": [
+          262900.34375,
+          49041.66015625,
+          36507.09765625,
+          39487.58984375,
+          38413.60546875,
+          38964.4296875,
+          37320.203125,
+          36990.8828125,
+          36621.4296875,
+          37582.25390625,
+          36763.70703125,
+          37959.4140625,
+          36742.32421875,
+          38582.4140625,
+          40406.734375,
+          41185.51171875
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.548828125
+      },
+      {
+        "rank": 2,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 845.4659666299121,
+        "step_ms": [
+          262900.65625,
+          49041.66015625,
+          36507.03515625,
+          39487.5625,
+          38413.6796875,
+          38964.38671875,
+          37320.18359375,
+          36990.890625,
+          36621.46875,
+          37582.234375,
+          36763.72265625,
+          37959.38671875,
+          36742.37109375,
+          38582.37109375,
+          40406.7578125,
+          41185.48828125
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.548828125
+      },
+      {
+        "rank": 3,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 845.4663605499081,
+        "step_ms": [
+          262901.1875,
+          49041.62109375,
+          36507.1171875,
+          39487.51171875,
+          38413.640625,
+          38964.41796875,
+          37320.203125,
+          36990.9453125,
+          36621.40625,
+          37582.296875,
+          36763.66015625,
+          37959.45703125,
+          36742.26953125,
+          38582.48828125,
+          40406.6875,
+          41185.5546875
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.548828125
+      }
+    ]
+  },
+  "run1": {
+    "http_status": 200,
+    "elapsed_s": 663.231416,
+    "bytes": 14318705,
+    "sha256": "d3efd4b1f25bd9d27da57c7d72f476645b15452b1721e4a381421be5010da349",
+    "ranks": [
+      {
+        "rank": 0,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 652.5682090499904,
+        "step_ms": [
+          41689.96484375,
+          39583.890625,
+          40381.13671875,
+          40612.28515625,
+          40743.3203125,
+          41525.6171875,
+          41229.44921875,
+          41701.8046875,
+          40717.01953125,
+          38584.48046875,
+          40644.9296875,
+          39054.51953125,
+          41298.875,
+          41600.25390625,
+          41650.21875,
+          41553.046875
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.568359375
+      },
+      {
+        "rank": 1,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 652.5681044500088,
+        "step_ms": [
+          41689.25390625,
+          39583.87109375,
+          40381.09765625,
+          40612.31640625,
+          40743.31640625,
+          41525.68359375,
+          41229.33203125,
+          41701.89453125,
+          40717.00390625,
+          38584.49609375,
+          40644.89453125,
+          39054.52734375,
+          41298.84375,
+          41600.28515625,
+          41650.20703125,
+          41553.08984375
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.568359375
+      },
+      {
+        "rank": 2,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 652.5684284800664,
+        "step_ms": [
+          41689.6171875,
+          39583.87109375,
+          40381.11328125,
+          40612.30859375,
+          40743.2734375,
+          41525.6796875,
+          41229.359375,
+          41701.88671875,
+          40716.9921875,
+          38584.5234375,
+          40644.8828125,
+          39054.5390625,
+          41298.82421875,
+          41600.28125,
+          41650.24609375,
+          41553.06640625
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.568359375
+      },
+      {
+        "rank": 3,
+        "valid": 227247,
+        "padded": 227248,
+        "grid": [
+          63,
+          45,
+          80
+        ],
+        "video_shape": [
+          48,
+          63,
+          45,
+          80
+        ],
+        "audio_shape": [
+          431,
+          64
+        ],
+        "text_shape": [
+          16,
+          5120
+        ],
+        "seed": 42,
+        "expert_mode": [
+          "None"
+        ],
+        "qkv": [
+          "NoneType"
+        ],
+        "blocks": 40,
+        "experts": 36,
+        "sd_enabled": 36,
+        "resident": 0,
+        "backing": "BackingKind.CHECKPOINT_MMAP",
+        "pinned": true,
+        "rank_local": true,
+        "denoise_s": 652.5687226400478,
+        "step_ms": [
+          41689.7890625,
+          39583.93359375,
+          40381.09375,
+          40612.3125,
+          40743.30078125,
+          41525.71875,
+          41229.265625,
+          41701.90625,
+          40717.01953125,
+          38584.51953125,
+          40644.87109375,
+          39054.52734375,
+          41298.81640625,
+          41600.30078125,
+          41650.22265625,
+          41553.09375
+        ],
+        "peak_allocated_gib": 40.14276838302612,
+        "peak_reserved_gib": 43.568359375
+      }
+    ]
+  }
+}
